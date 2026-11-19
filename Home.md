@@ -1,5 +1,3 @@
-## AI Provider TypeSafe AI
-
 Connect Backdrop’s AI features to TypeSafe AI for structured judgments with probability scores. Use it to answer yes-or-no questions, choose a category, score an input, or check content for policy violations.
 
 ## Set up
